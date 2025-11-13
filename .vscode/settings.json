@@ -1,0 +1,8 @@
+{
+  "java.completion.favoriteStaticMembers": [
+    "org.junit.Assert.*",
+    "org.junit.Assume.*",
+    "org.mockito.Mockito.*",
+    "org.mockito.ArgumentMatchers.*"
+  ]
+}
